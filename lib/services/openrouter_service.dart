@@ -3,7 +3,6 @@ import 'package:http/http.dart' as http;
 import 'package:flutter/foundation.dart';
 
 class OpenRouterService {
-  static const String _apiKey = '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';
   static const String _endpoint = 'https://openrouter.ai/api/v1/chat/completions';
 
   /// Verifies if the image contains the expected medication.
